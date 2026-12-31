@@ -7,7 +7,7 @@ Welcome to my very sophisticated center, or as some would say "plain".
 
 <p align="center">
   <img alt="Coral Fox's GitHub stats"
-       src="https://github-readme-stats.vercel.app/api?username=coralfoxthebeachfurry&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_mocha" />
+       src="https://github-stats-extended.vercel.app/api?username=coralfoxthebeachfurry&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_mocha" />
 </p>
 
 <p align="center">
